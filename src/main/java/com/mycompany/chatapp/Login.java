@@ -62,5 +62,12 @@ public class Login {
         if (input == null) return false;
         return input.contains("_") && input.length() <= 5;
     }
+   /**
+     * Checks the stored password — used after the object is fully built.
+     * Delegates to the parameterised version.
+     */
+    public boolean checkPasswordComplexity() {
+        return checkPasswordComplexity(this.password);
+    }
 
     
